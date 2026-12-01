@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Connessione al PC...</title>
+    <!-- Reindirizzamento automatico -->
+    <meta http-equiv="refresh" content="1; url=http://192.168.1.18:5000">
+    <style>
+        body {
+            background-color: #000;
+            color: #0f0;
+            font-family: 'Courier New', Courier, monospace;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            text-align: center;
+        }
+        a.btn {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 15px 30px;
+            border: 2px solid #0f0;
+            color: #0f0;
+            text-decoration: none;
+            font-size: 22px;
+            font-weight: bold;
+            background: rgba(0, 30, 0, 0.8);
+        }
+        a.btn:hover, a.btn:focus {
+            background: #0f0;
+            color: #000;
+        }
+    </style>
+</head>
+<body>
+    <h2>Reindirizzamento al server locale in corso...</h2>
+    <p>Se non parte automaticamente, clicca il pulsante qui sotto:</p>
+    
+    <a class="btn" href="http://192.168.1.18:5000">AVVIA STREAM PC</a>
+
+    <script>
+        setTimeout(function() {
+            window.location.href = "http://192.168.1.18:5000";
+        }, 800);
+    </script>
+</body>
+</html>
